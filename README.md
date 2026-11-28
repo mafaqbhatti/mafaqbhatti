@@ -21,37 +21,6 @@
 
 ---
 
-### 💻 `system.info --verbose`
-
-```bash
-$ cat << EOF
-> Name       : Muhammad Afaq Bhatti
-> Role       : AI Engineer & Machine Learning Engineer
-> Focus      : Spatiotemporal Modeling, Computer Vision, Agentic Workflows & Advanced RAG
-> Philosophy : "From complex scientific data & deep architectures to robust, low-latency production inference."
-EOF
-```
-
-- 🛰️ **Spatiotemporal Deep Learning & Earth Observation AI:** Designing hybrid spatio-temporal architectures (**ResNet-34 + ConvLSTM + U-Net**) for planetary-scale multi-band satellite forecasting (Sentinel-1 SAR, CHIRPS precipitation, SRTM DEM/slope) with automated raster ingestion pipelines.
-- 👁️ **Computer Vision & Biometrics:** Architecting real-time edge face detection, alignment, high-accuracy feature recognition using **ArcFace embeddings**, and anti-spoofing/liveness verification engines.
-- 🧠 **Generative AI & Agentic Systems:** Implementing multi-agent autonomous decision workflows, token-optimized **GraphRAG**, semantic cache routing, and speculative parallel inference execution with groundedness verification.
-- ⚙️ **Applied MLOps Backbone:** Ensuring zero-downtime serving, model versioning, and reproducibility via **MLflow**, **DVC**, **BentoML**, **FastAPI**, and **Docker**.
-
----
-
-### 🛠️ `tech_stack.matrix`
-
-| Domain | Technologies, Frameworks & Libraries |
-| :--- | :--- |
-| **Deep Learning & Core ML** | PyTorch, ConvLSTM, U-Net, ResNet (18/34), ArcFace, OpenCV, Scikit-learn, Hugging Face Transformers |
-| **Generative AI & LLMs** | LangChain, LlamaIndex, LightRAG, Agentic Workflows, Semantic Routing, Speculative Decoding, Prompt Telemetry |
-| **Geospatial & Planetary AI** | Google Earth Engine (GEE), SAR Backscatter (VV/VH), GeoTIFF Rasters, Spatial Patching & Streaming Normalization |
-| **Vector DBs & Embeddings** | FAISS, Pinecone, ChromaDB, Sentence-Transformers, Knowledge Graphs |
-| **Data & Feature Engineering** | NumPy, Pandas, Polars, DuckDB, SciPy, Spatial Indexing, Data Validation |
-| **MLOps, Serving & Infra** | MLflow, DVC, BentoML, FastAPI, Streamlit, Docker, GitHub Actions, Linux |
-
----
-
 ### 📊 `metrics.dashboard`
 
 <div align="center">
@@ -62,6 +31,19 @@ EOF
 </p>
 
 </div>
+
+---
+
+### 🛠️ `tech_stack.matrix`
+
+| Domain | Technologies, Frameworks & Libraries |
+| :--- | :--- |
+| **Languages & Query** | Python 3.12, TypeScript / JavaScript, Cypher, SQL, C++ |
+| **LLMs, Agents & GraphRAG** | LangGraph, LightRAG, LangChain, MCP (Model Context Protocol), Groq, Gemini, NVIDIA Build, Cloudflare Workers AI, Pydantic v2 (Structured Outputs), Verbatim Quote Grounding & Drift Detection, LLM / RAG Evaluation Harnesses |
+| **Knowledge Graphs & Databases** | FalkorDB (Vector & Full-Text Indexes, Graph Algorithms), PostgreSQL (Prisma, Supabase Auth & RLS), SQLite, Redis, MongoDB, NanoVectorDB, GraphML, Sentence-Transformers (`BAAI/bge-small`) |
+| **Deep Learning, 3D & Geospatial** | PyTorch, CUDA, Neural Radiance Fields (NeRF), ConvLSTM, U-Net, ResNet (18/34), RetinaFace, ArcFace, OpenCV, scikit-learn, ONNX, NumPy, Pandas, SciPy, Sentinel-1 SAR, Google Earth Engine (GEE) |
+| **Backends, Streaming & Web UIs** | FastAPI, Server-Sent Events (SSE), Apache Kafka, Next.js (14/15), React 19, Vite, Tailwind CSS, Express.js, Node.js, Streamlit, Socket.io |
+| **MLOps, Testing & Cloud Infra** | Docker & Docker Compose, AWS (EC2, S3, SSM), Vercel, Caddy, Nginx, Terraform, MLflow, DVC, BentoML, Prefect, GitHub Actions, Jenkins, Pytest, mypy (strict), Ruff, uv |
 
 ---
 
