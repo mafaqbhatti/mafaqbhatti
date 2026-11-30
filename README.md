@@ -2,17 +2,17 @@
 
 <!-- Terminal Header Typing SVG -->
 <a href="https://github.com/mafaqbhatti">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=750&lines=echo+%22Hello%2C+World!+I'm+Afaq+Bhatti%22;AI+Engineer+%7C+Machine+Learning+Engineer;Spatiotemporal+Deep+Learning+%26+Computer+Vision;Multi-Agent+LLM+Architectures+%26+Cost-Aware+RAG" alt="Terminal Typing Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=750&lines=echo+%22Hello%2C+World!+I'm+Afaq+Bhatti%22;Full+Stack+AI+Engineer+%7C+End-to-End+Systems+Architect;Next.js%2C+FastAPI+%26+Event-Driven+AI+Backends;Multi-Agent+LLMs%2C+GraphRAG%2C+Computer+Vision+%26+MLOps" alt="Terminal Typing Header" />
 </a>
 
 <p align="center">
-  <strong>Engineering spatiotemporal neural architectures, high-accuracy computer vision, and cost-optimized Generative AI systems.</strong>
+  <strong>Architecting end-to-end Full Stack AI systems—from Next.js/React interfaces and scalable FastAPI/Kafka backends to multi-agent LLMs, GraphRAG, and computer vision.</strong>
 </p>
 
 <!-- Social Badges -->
 <p align="center">
   <a href="https://linkedin.com/in/m-afaq-bhatti" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/mafaqbhatti" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://mafaqbhatti.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://kaggle.com/mafaqbhattiofficial" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="mailto:mafaqbhatti24@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -51,7 +51,7 @@
 
 ```bash
 $ ping -c 1 afaqbhatti.dev
-# [200 OK] Open for AI/ML Engineering opportunities & research collaborations.
+# [200 OK] Open for Full Stack AI Engineering opportunities & collaborations.
 ```
 
 </div>
