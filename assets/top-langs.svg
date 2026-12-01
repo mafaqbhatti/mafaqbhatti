@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="200" viewBox="0 0 362 200" fill="none" role="img" aria-labelledby="title-id desc-id">
+  <title id="title-id">Most Used Languages</title>
+  <desc id="desc-id">Compact summary of most used programming languages across public GitHub repositories.</desc>
+
+  <rect x="0.5" y="0.5" rx="4.5" width="361" height="199" fill="#1A1B27" stroke="#1A1B27" />
+
+  <text x="25" y="35" fill="#00FF66" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="600">Most Used Languages</text>
+
+  <defs>
+    <clipPath id="progress-bar-clip">
+      <rect x="0" y="0" width="312" height="8" rx="4" ry="4" />
+    </clipPath>
+  </defs>
+
+  <g transform="translate(25, 55)">
+    <rect x="0" y="0" width="312" height="8" rx="4" ry="4" fill="#292E42" />
+    <g clip-path="url(#progress-bar-clip)">
+      <rect x="0.00" y="0" width="207.60" height="8" fill="#3572A5" />
+      <rect x="207.60" y="0" width="68.11" height="8" fill="#3178c6" />
+      <rect x="275.71" y="0" width="23.65" height="8" fill="#f1e05a" />
+      <rect x="299.36" y="0" width="6.04" height="8" fill="#f34b7d" />
+      <rect x="305.39" y="0" width="5.31" height="8" fill="#89e051" />
+      <rect x="310.70" y="0" width="1.30" height="8" fill="#844FBA" />
+    </g>
+  </g>
+
+  <g>
+    <g transform="translate(25, 92)">
+      <circle cx="5" cy="5" r="5" fill="#3572A5" />
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Python 66.54%</text>
+    </g>
+    <g transform="translate(192, 92)">
+      <circle cx="5" cy="5" r="5" fill="#3178c6" />
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">TypeScript 21.83%</text>
+    </g>
+    <g transform="translate(25, 124)">
+      <circle cx="5" cy="5" r="5" fill="#f1e05a" />
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">JavaScript 7.58%</text>
+    </g>
+    <g transform="translate(192, 124)">
+      <circle cx="5" cy="5" r="5" fill="#f34b7d" />
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">C++ 1.93%</text>
+    </g>
+    <g transform="translate(25, 156)">
+      <circle cx="5" cy="5" r="5" fill="#89e051" />
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Shell 1.70%</text>
+    </g>
+    <g transform="translate(192, 156)">
+      <circle cx="5" cy="5" r="5" fill="#844FBA" />
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">HCL 0.42%</text>
+    </g>
+  </g>
+</svg>
