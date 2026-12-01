@@ -15,38 +15,42 @@
   <g transform="translate(25, 55)">
     <rect x="0" y="0" width="312" height="8" rx="4" ry="4" fill="#292E42" />
     <g clip-path="url(#progress-bar-clip)">
-      <rect x="0.00" y="0" width="207.60" height="8" fill="#3572A5" />
-      <rect x="207.60" y="0" width="68.11" height="8" fill="#3178c6" />
-      <rect x="275.71" y="0" width="23.65" height="8" fill="#f1e05a" />
-      <rect x="299.36" y="0" width="6.04" height="8" fill="#f34b7d" />
-      <rect x="305.39" y="0" width="5.31" height="8" fill="#89e051" />
-      <rect x="310.70" y="0" width="1.30" height="8" fill="#844FBA" />
+      <rect x="0.00" y="0" width="207.60" height="8" fill="#2AC3DE" />
+      <rect x="207.60" y="0" width="68.11" height="8" fill="#E0AF68" />
+      <rect x="275.71" y="0" width="23.65" height="8" fill="#7AA2F7" />
+      <rect x="299.36" y="0" width="6.04" height="8" fill="#F7768E" />
+      <rect x="305.39" y="0" width="5.31" height="8" fill="#9ECE6A" />
+      <rect x="310.70" y="0" width="1.30" height="8" fill="#BB9AF7" />
+      <line x1="207.60" y1="0" x2="207.60" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="275.71" y1="0" x2="275.71" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="299.36" y1="0" x2="299.36" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="305.39" y1="0" x2="305.39" y2="8" stroke="#1A1B27" stroke-width="1.5" />
     </g>
   </g>
 
   <g>
     <g transform="translate(25, 92)">
-      <circle cx="5" cy="5" r="5" fill="#3572A5" />
+      <circle cx="5" cy="5" r="5" fill="#2AC3DE" />
       <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Python 66.54%</text>
     </g>
     <g transform="translate(192, 92)">
-      <circle cx="5" cy="5" r="5" fill="#3178c6" />
+      <circle cx="5" cy="5" r="5" fill="#E0AF68" />
       <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">TypeScript 21.83%</text>
     </g>
     <g transform="translate(25, 124)">
-      <circle cx="5" cy="5" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="5" r="5" fill="#7AA2F7" />
       <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">JavaScript 7.58%</text>
     </g>
     <g transform="translate(192, 124)">
-      <circle cx="5" cy="5" r="5" fill="#f34b7d" />
+      <circle cx="5" cy="5" r="5" fill="#F7768E" />
       <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">C++ 1.93%</text>
     </g>
     <g transform="translate(25, 156)">
-      <circle cx="5" cy="5" r="5" fill="#89e051" />
+      <circle cx="5" cy="5" r="5" fill="#9ECE6A" />
       <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Shell 1.70%</text>
     </g>
     <g transform="translate(192, 156)">
-      <circle cx="5" cy="5" r="5" fill="#844FBA" />
+      <circle cx="5" cy="5" r="5" fill="#BB9AF7" />
       <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">HCL 0.42%</text>
     </g>
   </g>

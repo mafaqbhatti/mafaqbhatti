@@ -15,46 +15,27 @@ from xml.sax.saxutils import escape
 
 GITHUB_API = "https://api.github.com"
 
-# Official GitHub Linguist colors for common languages
-LINGUIST_COLORS: dict[str, str] = {
-    "Python": "#3572A5",
-    "TypeScript": "#3178c6",
-    "JavaScript": "#f1e05a",
-    "C++": "#f34b7d",
-    "C": "#555555",
-    "C#": "#178600",
-    "Shell": "#89e051",
-    "HCL": "#844FBA",
-    "Dockerfile": "#384d54",
-    "Go": "#00ADD8",
-    "Rust": "#dea584",
-    "Java": "#b07219",
-    "Jupyter Notebook": "#DA5B0B",
-    "HTML": "#e34c26",
-    "CSS": "#563d7c",
-    "SCSS": "#c6538c",
-    "Cypher": "#34c0eb",
-    "SQL": "#e38c00",
-    "PLpgSQL": "#336790",
-    "Makefile": "#427819",
-    "PowerShell": "#012456",
-    "Batchfile": "#C1F12E",
-    "YAML": "#cb171e",
-    "Lua": "#000080",
-    "Dart": "#00B4AB",
-    "Kotlin": "#A97BFF",
-    "Swift": "#F05138",
-    "Ruby": "#701516",
-    "PHP": "#4F5D95",
-}
+# Curated TokyoNight palette ordered for maximum adjacent contrast and eye comfort
+DISTINCT_PALETTE: tuple[str, ...] = (
+    "#2AC3DE",  # Cyan / Teal
+    "#E0AF68",  # Warm Gold
+    "#7AA2F7",  # Periwinkle Blue
+    "#F7768E",  # Soft Coral
+    "#9ECE6A",  # Sage Green
+    "#BB9AF7",  # Soft Lavender
+    "#FF9E64",  # Muted Apricot
+    "#73DACA",  # Seafoam
+)
 
 
-def fallback_color(language: str) -> str:
-    """Return a deterministic hex color for languages not in LINGUIST_COLORS."""
+def language_color(index: int, language: str) -> str:
+    """Return a distinct, eye-friendly color for a ranked language slot."""
+    if index < len(DISTINCT_PALETTE):
+        return DISTINCT_PALETTE[index]
     digest = hashlib.sha256(language.encode("utf-8")).hexdigest()
-    r = 90 + (int(digest[0:2], 16) % 140)
-    g = 90 + (int(digest[2:4], 16) % 140)
-    b = 90 + (int(digest[4:6], 16) % 140)
+    r = 100 + (int(digest[0:2], 16) % 120)
+    g = 100 + (int(digest[2:4], 16) % 120)
+    b = 100 + (int(digest[4:6], 16) % 120)
     return f"#{r:02x}{g:02x}{b:02x}"
 
 
@@ -149,9 +130,10 @@ def render_compact_svg(languages: list[tuple[str, int]], langs_count: int) -> st
     font_family = "'Segoe UI', Ubuntu, Sans-Serif"
 
     bar_segments: list[str] = []
+    bar_separators: list[str] = []
     cursor_x = 0.0
     for idx, (lang, size) in enumerate(top):
-        color = LINGUIST_COLORS.get(lang, fallback_color(lang))
+        color = language_color(idx, lang)
         if idx == len(top) - 1:
             seg_w = max(0.0, bar_width - cursor_x)
         else:
@@ -159,6 +141,10 @@ def render_compact_svg(languages: list[tuple[str, int]], langs_count: int) -> st
         bar_segments.append(
             f'      <rect x="{cursor_x:.2f}" y="0" width="{seg_w:.2f}" height="{bar_height}" fill="{color}" />'
         )
+        if idx > 0 and seg_w >= 3.0:
+            bar_separators.append(
+                f'      <line x1="{cursor_x:.2f}" y1="0" x2="{cursor_x:.2f}" y2="{bar_height}" stroke="#1A1B27" stroke-width="1.5" />'
+            )
         cursor_x += seg_w
 
     # 2-column grid below the stacked progress bar
@@ -173,7 +159,7 @@ def render_compact_svg(languages: list[tuple[str, int]], langs_count: int) -> st
         x = col_x[col]
         y = row_start_y + (row * row_step_y)
         pct = (size / total_bytes) * 100.0
-        color = LINGUIST_COLORS.get(lang, fallback_color(lang))
+        color = language_color(idx, lang)
         label = escape(f"{lang} {pct:.2f}%")
         legend_items.append(
             f'    <g transform="translate({x}, {y})">\n'
@@ -182,7 +168,7 @@ def render_compact_svg(languages: list[tuple[str, int]], langs_count: int) -> st
             f"    </g>"
         )
 
-    bar_xml = "\n".join(bar_segments)
+    bar_xml = "\n".join(bar_segments + bar_separators)
     legend_xml = "\n".join(legend_items)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" role="img" aria-labelledby="title-id desc-id">
