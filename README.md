@@ -26,7 +26,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mafaqbhatti&theme=tokyonight&starting_year=2024&hide_border=true&stroke=00FF66&ring=00FF66&fire=00FF66&currStreakNum=00FF66&sideNums=00FF66&sideLabels=9ECE6A&dates=7AA2F7" width="56%" alt="GitHub Contributions & Streak" />
+  <img src="./assets/streak-stats.svg" width="56%" alt="GitHub Contributions & Streak" />
   <img src="./assets/top-langs.svg" width="41%" alt="Top Languages" />
 </p>
 

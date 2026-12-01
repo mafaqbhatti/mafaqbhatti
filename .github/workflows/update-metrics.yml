@@ -1,0 +1,53 @@
+name: Update Profile Metrics SVGs
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/generate_metrics.py"
+      - ".github/workflows/update-metrics.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Dashboard SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          python .github/scripts/generate_metrics.py \
+            --username mafaqbhatti \
+            --starting-year 2024 \
+            --exclude-repos "portfolio-,AssessOps" \
+            --hide-langs "html,css" \
+            --langs-count 6 \
+            --langs-output assets/top-langs.svg \
+            --streak-output assets/streak-stats.svg
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet assets/top-langs.svg assets/streak-stats.svg && [ -z "$(git status --porcelain assets/top-langs.svg assets/streak-stats.svg)" ]; then
+            echo "No changes to dashboard SVGs"
+            exit 0
+          fi
+          git add assets/top-langs.svg assets/streak-stats.svg
+          git commit -m "chore(metrics): update dashboard svgs"
+          git push
