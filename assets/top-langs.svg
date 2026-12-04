@@ -15,43 +15,42 @@
   <g transform="translate(25, 54)">
     <rect x="0" y="0" width="312" height="8" rx="4" ry="4" fill="#292E42" />
     <g clip-path="url(#progress-bar-clip)">
-      <rect x="0.00" y="0" width="155.53" height="8" fill="#2AC3DE" />
-      <rect x="155.53" y="0" width="133.97" height="8" fill="#E0AF68" />
-      <rect x="289.50" y="0" width="14.27" height="8" fill="#7AA2F7" />
-      <rect x="303.77" y="0" width="4.01" height="8" fill="#F7768E" />
-      <rect x="307.78" y="0" width="3.43" height="8" fill="#9ECE6A" />
-      <rect x="311.21" y="0" width="0.79" height="8" fill="#BB9AF7" />
-      <line x1="155.53" y1="0" x2="155.53" y2="8" stroke="#1A1B27" stroke-width="1.5" />
-      <line x1="289.50" y1="0" x2="289.50" y2="8" stroke="#1A1B27" stroke-width="1.5" />
-      <line x1="303.77" y1="0" x2="303.77" y2="8" stroke="#1A1B27" stroke-width="1.5" />
-      <line x1="307.78" y1="0" x2="307.78" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <rect x="0.00" y="0" width="157.93" height="8" fill="#2AC3DE" />
+      <rect x="157.93" y="0" width="133.79" height="8" fill="#E0AF68" />
+      <rect x="291.72" y="0" width="12.28" height="8" fill="#7AA2F7" />
+      <rect x="304.00" y="0" width="4.19" height="8" fill="#F7768E" />
+      <rect x="308.20" y="0" width="2.95" height="8" fill="#9ECE6A" />
+      <rect x="311.15" y="0" width="0.85" height="8" fill="#BB9AF7" />
+      <line x1="157.93" y1="0" x2="157.93" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="291.72" y1="0" x2="291.72" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="304.00" y1="0" x2="304.00" y2="8" stroke="#1A1B27" stroke-width="1.5" />
     </g>
   </g>
 
   <g>
     <g transform="translate(25, 86)">
       <circle cx="5" cy="5" r="5" fill="#2AC3DE" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">TypeScript 49.85%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Python 50.62%</text>
     </g>
     <g transform="translate(192, 86)">
       <circle cx="5" cy="5" r="5" fill="#E0AF68" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Python 42.94%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">TypeScript 42.88%</text>
     </g>
     <g transform="translate(25, 118)">
       <circle cx="5" cy="5" r="5" fill="#7AA2F7" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">JavaScript 4.57%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">JavaScript 3.94%</text>
     </g>
     <g transform="translate(192, 118)">
       <circle cx="5" cy="5" r="5" fill="#F7768E" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Shell 1.29%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Shell 1.34%</text>
     </g>
     <g transform="translate(25, 150)">
       <circle cx="5" cy="5" r="5" fill="#9ECE6A" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">C++ 1.10%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">C++ 0.95%</text>
     </g>
     <g transform="translate(192, 150)">
       <circle cx="5" cy="5" r="5" fill="#BB9AF7" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Jupyter Notebook 0.25%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">PowerShell 0.27%</text>
     </g>
   </g>
 </svg>
