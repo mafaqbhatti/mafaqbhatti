@@ -15,43 +15,44 @@
   <g transform="translate(25, 54)">
     <rect x="0" y="0" width="312" height="8" rx="4" ry="4" fill="#292E42" />
     <g clip-path="url(#progress-bar-clip)">
-      <rect x="0.00" y="0" width="175.43" height="8" fill="#2AC3DE" />
-      <rect x="175.43" y="0" width="112.94" height="8" fill="#E0AF68" />
-      <rect x="288.37" y="0" width="10.36" height="8" fill="#7AA2F7" />
-      <rect x="298.73" y="0" width="7.24" height="8" fill="#F7768E" />
-      <rect x="305.97" y="0" width="3.54" height="8" fill="#9ECE6A" />
-      <rect x="309.51" y="0" width="2.49" height="8" fill="#BB9AF7" />
-      <line x1="175.43" y1="0" x2="175.43" y2="8" stroke="#1A1B27" stroke-width="1.5" />
-      <line x1="288.37" y1="0" x2="288.37" y2="8" stroke="#1A1B27" stroke-width="1.5" />
-      <line x1="298.73" y1="0" x2="298.73" y2="8" stroke="#1A1B27" stroke-width="1.5" />
-      <line x1="305.97" y1="0" x2="305.97" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <rect x="0.00" y="0" width="166.71" height="8" fill="#2AC3DE" />
+      <rect x="166.71" y="0" width="103.66" height="8" fill="#E0AF68" />
+      <rect x="270.36" y="0" width="18.96" height="8" fill="#7AA2F7" />
+      <rect x="289.32" y="0" width="12.78" height="8" fill="#F7768E" />
+      <rect x="302.11" y="0" width="6.64" height="8" fill="#9ECE6A" />
+      <rect x="308.75" y="0" width="3.25" height="8" fill="#BB9AF7" />
+      <line x1="166.71" y1="0" x2="166.71" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="270.36" y1="0" x2="270.36" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="289.32" y1="0" x2="289.32" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="302.11" y1="0" x2="302.11" y2="8" stroke="#1A1B27" stroke-width="1.5" />
+      <line x1="308.75" y1="0" x2="308.75" y2="8" stroke="#1A1B27" stroke-width="1.5" />
     </g>
   </g>
 
   <g>
     <g transform="translate(25, 86)">
       <circle cx="5" cy="5" r="5" fill="#2AC3DE" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Python 56.23%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Python 53.43%</text>
     </g>
     <g transform="translate(192, 86)">
       <circle cx="5" cy="5" r="5" fill="#E0AF68" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">TypeScript 36.20%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">TypeScript 33.22%</text>
     </g>
     <g transform="translate(25, 118)">
       <circle cx="5" cy="5" r="5" fill="#7AA2F7" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">JavaScript 3.32%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Jupyter Notebook 6.08%</text>
     </g>
     <g transform="translate(192, 118)">
       <circle cx="5" cy="5" r="5" fill="#F7768E" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">HCL 2.32%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">JavaScript 4.10%</text>
     </g>
     <g transform="translate(25, 150)">
       <circle cx="5" cy="5" r="5" fill="#9ECE6A" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Shell 1.13%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">HCL 2.13%</text>
     </g>
     <g transform="translate(192, 150)">
       <circle cx="5" cy="5" r="5" fill="#BB9AF7" />
-      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">C++ 0.80%</text>
+      <text x="16" y="9.5" fill="#9ECE6A" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400">Shell 1.04%</text>
     </g>
   </g>
 </svg>
