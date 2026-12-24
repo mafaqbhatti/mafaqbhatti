@@ -1,0 +1,88 @@
+{
+  "username": "mafaqbhatti",
+  "name": "Afaq Bhatti",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Full Stack AI Engineer",
+    "End-to-End Systems Architect",
+    "Multi-Agent LLMs & GraphRAG"
+  ],
+  "chips": [
+    "@mafaqbhatti",
+    "open for AI engineering roles"
+  ],
+  "headlines": [
+    "Architecting end-to-end Full Stack AI systems that hold up in production.",
+    "Multi-agent LLMs, GraphRAG, computer vision & event-driven backends.",
+    "Next.js/React interfaces backed by FastAPI, Kafka, Postgres & FalkorDB."
+  ],
+  "about": "I build production LLM platforms, GraphRAG retrieval pipelines, computer vision models, and scalable Next.js + FastAPI/Kafka systems — paired with strict evaluation harnesses to verify they hold up under real traffic.",
+  "now": "building multi-tenant RAG guardrails, FalkorDB graphs & ML systems at ElevenSoftwares.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/m-afaq-bhatti",
+      "url": "https://linkedin.com/in/m-afaq-bhatti"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "mafaqbhatti.netlify.app",
+      "url": "https://mafaqbhatti.netlify.app/"
+    },
+    {
+      "kind": "guides",
+      "label": "Kaggle",
+      "handle": "mafaqbhattiofficial",
+      "url": "https://kaggle.com/mafaqbhattiofficial"
+    },
+    {
+      "kind": "github",
+      "label": "Email",
+      "handle": "mafaqbhatti24@gmail.com",
+      "url": "mailto:mafaqbhatti24@gmail.com"
+    }
+  ],
+  "work_subtitle": "production AI, GraphRAG & multi-agent systems",
+  "projects": [
+    {
+      "repo": "policy-copilot-platform",
+      "description": "12-layer multi-tenant LLM/RAG platform with Postgres RLS, guardrails & CI evals.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Fencekeep",
+      "description": "FalkorDB decision knowledge graph with verified quotes and drift detection.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "FinOps-Optimized-GraphRAG",
+      "description": "LightRAG knowledge-graph retrieval engine cutting indexing & inference costs by 50x.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "AgenticHire-",
+      "description": "Autonomous 5-agent AI recruitment pipeline over Apache Kafka, PostgreSQL, and Next.js.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": [
+    "py",
+    "ts",
+    "nextjs",
+    "react",
+    "fastapi",
+    "pytorch",
+    "postgres",
+    "redis",
+    "kafka",
+    "docker",
+    "aws",
+    "githubactions"
+  ]
+}

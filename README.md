@@ -1,57 +1,37 @@
-<div align="center">
-
-<!-- Terminal Header Typing SVG -->
-<a href="https://github.com/mafaqbhatti">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=750&lines=echo+%22Hello%2C+World!+I'm+Afaq+Bhatti%22;Full+Stack+AI+Engineer+%7C+End-to-End+Systems+Architect;Next.js%2C+FastAPI+%26+Event-Driven+AI+Backends;Multi-Agent+LLMs%2C+GraphRAG%2C+Computer+Vision+%26+MLOps" alt="Terminal Typing Header" />
-</a>
-
 <p align="center">
-  <strong>Architecting end-to-end Full Stack AI systems—from Next.js/React interfaces and scalable FastAPI/Kafka backends to multi-agent LLMs, GraphRAG, and computer vision.</strong>
+  <img src="assets/hero.svg" width="100%" alt="Afaq Bhatti. Full Stack AI Engineer / End-to-End Systems Architect / Multi-Agent LLMs &amp; GraphRAG.">
 </p>
 
-<!-- Social Badges -->
 <p align="center">
-  <a href="https://linkedin.com/in/m-afaq-bhatti" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mafaqbhatti.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://kaggle.com/mafaqbhattiofficial" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="mailto:mafaqbhatti24@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="assets/about.svg" width="100%" alt="Architecting end-to-end Full Stack AI systems that hold up in production. Multi-agent LLMs, GraphRAG, computer vision &amp; event-driven backends. Next.js/React interfaces backed by FastAPI, Kafka, Postgres &amp; FalkorDB. I build production LLM platforms, GraphRAG retrieval pipelines, computer vision models, and scalable Next.js + FastAPI/Kafka systems — paired with strict evaluation harnesses to verify they hold up under real traffic. Right now: building multi-tenant RAG guardrails, FalkorDB graphs &amp; ML systems at ElevenSoftwares.">
 </p>
 
-</div>
-
----
-
-### 📊 `metrics.dashboard`
-
-<div align="center">
-
 <p align="center">
-  <img src="./assets/streak-stats.svg" width="56%" alt="GitHub Contributions & Streak" />
-  <img src="./assets/top-langs.svg" width="41%" alt="Top Languages" />
+  <a href="https://linkedin.com/in/m-afaq-bhatti"><img src="assets/link-1.svg" width="24%" alt="LinkedIn in/m-afaq-bhatti"></a>
+  <a href="https://mafaqbhatti.netlify.app/"><img src="assets/link-2.svg" width="24%" alt="Portfolio mafaqbhatti.netlify.app"></a>
+  <a href="https://kaggle.com/mafaqbhattiofficial"><img src="assets/link-3.svg" width="24%" alt="Kaggle mafaqbhattiofficial"></a>
+  <a href="mailto:mafaqbhatti24@gmail.com"><img src="assets/link-4.svg" width="24%" alt="Email mafaqbhatti24@gmail.com"></a>
 </p>
 
-</div>
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/mafaqbhatti/policy-copilot-platform"><img src="assets/project-1.svg" width="49%" alt="policy-copilot-platform: 12-layer multi-tenant LLM/RAG platform with Postgres RLS, guardrails &amp; CI evals."></a>
+  <a href="https://github.com/mafaqbhatti/Fencekeep"><img src="assets/project-2.svg" width="49%" alt="Fencekeep: FalkorDB decision knowledge graph with verified quotes and drift detection."></a>
+  <a href="https://github.com/mafaqbhatti/FinOps-Optimized-GraphRAG"><img src="assets/project-3.svg" width="49%" alt="FinOps-Optimized-GraphRAG: LightRAG knowledge-graph retrieval engine cutting indexing &amp; inference costs by 50x."></a>
+  <a href="https://github.com/mafaqbhatti/AgenticHire-"><img src="assets/project-4.svg" width="49%" alt="AgenticHire-: Autonomous 5-agent AI recruitment pipeline over Apache Kafka, PostgreSQL, and Next.js."></a>
+</p>
 
-### 🛠️ `tech_stack.matrix`
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, ts, nextjs, react, fastapi, pytorch, postgres, redis, kafka, docker, aws, githubactions">
+</p>
 
-| Domain | Technologies, Frameworks & Libraries |
-| :--- | :--- |
-| **Languages & Query** | Python 3.12, TypeScript / JavaScript, Cypher, SQL, C++ |
-| **LLMs, Agents & GraphRAG** | LangGraph, LightRAG, LangChain, MCP (Model Context Protocol), Groq, Gemini, NVIDIA Build, Cloudflare Workers AI, Pydantic v2 (Structured Outputs), Verbatim Quote Grounding & Drift Detection, LLM / RAG Evaluation Harnesses |
-| **Knowledge Graphs & Databases** | FalkorDB (Vector & Full-Text Indexes, Graph Algorithms), PostgreSQL (Prisma, Supabase Auth & RLS), SQLite, Redis, MongoDB, NanoVectorDB, GraphML, Sentence-Transformers (`BAAI/bge-small`) |
-| **Deep Learning, 3D & Geospatial** | PyTorch, CUDA, Neural Radiance Fields (NeRF), ConvLSTM, U-Net, ResNet (18/34), RetinaFace, ArcFace, OpenCV, scikit-learn, ONNX, NumPy, Pandas, SciPy, Sentinel-1 SAR, Google Earth Engine (GEE) |
-| **Backends, Streaming & Web UIs** | FastAPI, Server-Sent Events (SSE), Apache Kafka, Next.js (14/15), React 19, Vite, Tailwind CSS, Express.js, Node.js, Streamlit, Socket.io |
-| **MLOps, Testing & Cloud Infra** | Docker & Docker Compose, AWS (EC2, S3, SSM), Vercel, Caddy, Nginx, Terraform, MLflow, DVC, BentoML, Prefect, GitHub Actions, Jenkins, Pytest, mypy (strict), Ruff, uv |
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="mafaqbhatti's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
----
-
-<div align="center">
-
-```bash
-$ ping -c 1 afaqbhatti.dev
-# [200 OK] Open for Full Stack AI Engineering opportunities & collaborations.
-```
-
-</div>
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of mafaqbhatti's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
