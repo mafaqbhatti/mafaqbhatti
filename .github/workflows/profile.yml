@@ -18,12 +18,12 @@ jobs:
       - name: 3D city with stats
         run: python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d.svg --accent "#d7ff3c"
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Fish tank on the contribution graph
         run: python3 scripts/fish.py ${{ github.repository_owner }} profile/fish.svg --accent "#d7ff3c"
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Commit
         run: |

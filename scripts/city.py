@@ -27,8 +27,15 @@ query($login: String!, $after: String) {
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name color } } }
       }
     }
+    forkedRepos: repositories(ownerAffiliations: OWNER, isFork: true) {
+      totalCount
+    }
+    pullRequests {
+      totalCount
+    }
     contributionsCollection {
       totalCommitContributions
+      restrictedContributionsCount
       totalPullRequestContributions
       totalIssueContributions
       contributionCalendar {
@@ -74,11 +81,11 @@ def fetch(login, token):
         "name": user["name"] or user["login"],
         "weeks": weeks,
         "total": cc["contributionCalendar"]["totalContributions"],
-        "commits": cc["totalCommitContributions"],
-        "prs": cc["totalPullRequestContributions"],
+        "commits": cc["totalCommitContributions"] + cc.get("restrictedContributionsCount", 0),
+        "prs": max(cc["totalPullRequestContributions"], user["pullRequests"]["totalCount"]),
         "issues": cc["totalIssueContributions"],
         "stars": sum(r["stargazerCount"] for r in repos),
-        "forks": sum(r["forkCount"] for r in repos),
+        "forks": user["forkedRepos"]["totalCount"],
         "repos": user["repositories"]["totalCount"],
         "streak": best,
         "active": sum(1 for d in days if d["contributionCount"]),
@@ -195,8 +202,8 @@ def render(d):
     o.append(appear(f'<text x="44" y="136" {FONT} font-size="17" fill="#a9adc6">contributions in the last 12 months · {d["active"]} active days</text>', 1.2, 6))
 
     # stat tiles
-    tiles = [("commits", d["commits"], "12 months"), ("pull requests", d["prs"], "12 months"),
-             ("stars earned", d["stars"], "all repos"), ("forks", d["forks"], "all repos"),
+    tiles = [("commits", d["commits"], "12 months"), ("pull requests", d["prs"], "all time"),
+             ("stars earned", d["stars"], "all repos"), ("forks", d["forks"], "forked repos"),
              ("public repos", d["repos"], "owned"), ("best streak", d["streak"], "days in a row")]
     x0, y0, tw, th, gap = 870, 92, 142, 84, 12
     for i, (label, val, sub) in enumerate(tiles):
