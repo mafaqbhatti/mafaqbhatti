@@ -16,7 +16,7 @@
     <rect x="0" y="0" width="312" height="8" rx="4" ry="4" fill="#292E42" />
     <g clip-path="url(#progress-bar-clip)">
       <rect x="0.00" y="0" width="204.01" height="8" fill="#2AC3DE" />
-      <rect x="204.01" y="0" width="80.98" height="8" fill="#E0AF68" />
+      <rect x="204.01" y="0" width="80.97" height="8" fill="#E0AF68" />
       <rect x="284.99" y="0" width="13.35" height="8" fill="#7AA2F7" />
       <rect x="298.33" y="0" width="9.21" height="8" fill="#F7768E" />
       <rect x="307.54" y="0" width="2.71" height="8" fill="#9ECE6A" />
